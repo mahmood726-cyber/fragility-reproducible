@@ -4,7 +4,7 @@
  "LICENSE": "6d631bfba0d2ae561f2215e05694769c9da28dff4b8fa6c0511affc871d496a3",
  "PREREG.md": "029edc7755d44f2dfaea53e36a8ab25611efe5fe163df5f7f460067aa8904954",
  "R/reference.R": "fda7ef1828ab1417e3e5a65b71f2a4c2d94d8b8aab7ee3b9c1e53132e3a15deb",
- "README.md": "1569990b210e0a027279ddfa73f5b64a14fc5a107fd3b8591df20119caf0063f",
+ "README.md": "219994b86cf7cb88c43fb9f20a99a03edefd9c2ae4b121ceb7eda762690fbfa9",
  "app/fixed/LICENSE": "9ef93bba7449dd90d4d56d657049842fc7ff0b073fb669b79daf267d68c1c8c6",
  "app/fixed/app-sha256.json": "6b0d7b26ca809761ab1048b46ee9266215895e27b24c732c257b37a8e06dc84b",
  "app/fixed/fragility/index.html": "9a4c37a2898026475820e51af575ae7aeee71defb03339604e18b96de1452950",
@@ -56,5 +56,5 @@
  "results/table1.csv": "f6b9765831d4f2f7fffada9dd038ba75431f91db83b3ed2a2e94ad462db8340b",
  "results/ties-fixed.json": "c5bd1a9a291afbaddee46f78fd4046c3e1e05fc3f20c9d8fe81addebc7472199",
  "results/ties-original.json": "0dd5995c89b833c9610e7fd2466ad9a403b6f6549ff871f388b4299ed659f541",
- "validate.R": "b342fe675938ad85af7fa50c8f7a8492997aad73478581c1bb28b192ad2fb312"
+ "validate.R": "4c2352b9587778951578f6c7f4d3b0ceaf28525dcc3a6ffd1262a5c7b4ffef71"
 }

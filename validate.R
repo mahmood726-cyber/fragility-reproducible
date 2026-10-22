@@ -38,9 +38,10 @@ cat(sprintf("Input SHA-256 checks PASS: %d files\n", length(pins)))
 work <- ".validate-work"
 if (file.exists(work)) stop("Existing .validate-work refused (stale-result guard); move it aside first")
 dir.create(work); dir.create(file.path(work, "corpus"))
-file.copy("corpus/probes.json", file.path(work, "corpus"))
-if (file.exists("corpus/worked_example.json")) file.copy("corpus/worked_example.json", file.path(work, "corpus"))
+invisible(file.copy("corpus/probes.json", file.path(work, "corpus")))
+if (file.exists("corpus/worked_example.json")) invisible(file.copy("corpus/worked_example.json", file.path(work, "corpus")))
 run_r <- function(script, wd, ...) {
+  force(script)  # resolve the script path before changing directory
   old <- setwd(wd); on.exit(setwd(old))
   env <- new.env(parent = globalenv()); t0 <- proc.time()[["elapsed"]]
   cmd <- c(...); assign("commandArgs", function(trailingOnly = FALSE) cmd, envir = env)
@@ -52,7 +53,9 @@ if (!identical(unname(tools::md5sum(file.path(work, "corpus/corpus.json"))), unn
   stop("Rebuilt corpus differs from corpus/corpus.json")
 cat("Corpus rebuild identical to corpus/corpus.json: PASS\n")
 dir.create(file.path(work, "results"))
-run_r(normalizePath("R/reference.R"), work, "results/reference.json", "ref-cache")  # fresh, empty cache
+dev_cache <- Sys.getenv("P33_DEV_REF_CACHE")  # development dry runs only; never set for the archived validation
+if (nzchar(dev_cache)) cat("WARNING: P33_DEV_REF_CACHE set - reference REUSED from", dev_cache, "- this is NOT a fresh refit\n")
+run_r(normalizePath("R/reference.R"), work, "results/reference.json", if (nzchar(dev_cache)) dev_cache else "ref-cache")
 fresh <- jsonlite::fromJSON(file.path(work, "results/reference.json"), simplifyVector = FALSE)$results
 arch <- jsonlite::fromJSON("results/reference.json", simplifyVector = FALSE)$results
 if (!identical(fresh, arch)) stop("Fresh reference differs from results/reference.json")
@@ -83,4 +86,5 @@ for (pl in c("D1", "D2", "D3")) {
   cat(sprintf("Planted defect %s: tie-qualified gate FAIL as required (%s)\n", pl, grep("checks pass", r, value = TRUE)))
 }
 cat(sprintf("Runtime: %.1f s\n", proc.time()[["elapsed"]] - start))
+if (nzchar(dev_cache)) cat("DEV DRY RUN (reference reused, not refitted)\n")
 cat(lines, sep = "\n")

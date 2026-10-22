@@ -73,7 +73,9 @@ the corpus and requires it identical; **refits every configuration with frag.ma*
 several hours on one core, about 1.3 million rma.uni calls); requires the fresh reference to equal
 `results/reference.json`; runs both page snapshots in Node (`node/run_page.cjs`) and compares them with the fresh
 reference; requires the counts to equal `expected/paper_values.json`; and plants three defects, each of which must
-fail. It exits nonzero on any failure. `node/verify_archive.cjs` checks the inventory, the app snapshot hashes, that
+fail. It exits nonzero on any failure. (`P33_DEV_REF_CACHE`, if set, reuses an existing per-configuration cache for
+development dry runs; the run then prints that it is NOT a fresh refit. It was not set for the recorded validation.)
+`node/verify_archive.cjs` checks the inventory, the app snapshot hashes, that
 `app/fixed` differs from `app/original` only in the files of `bench/fix.patch`, archived summaries vs
 `expected/paper_values.json`, metadata placeholders and text hygiene.
 
