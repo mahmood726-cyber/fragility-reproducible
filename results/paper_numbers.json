@@ -1,0 +1,53 @@
+{
+ "inputs": 629,
+ "inputs_by_source": {
+  "dat.ns": 564,
+  "dat.ad": 1,
+  "metadat": 56,
+  "probe": 8
+ },
+ "configurations": 1887,
+ "rows_used": 13746,
+ "status": {
+  "sig": 417,
+  "nonsig": 1467,
+  "error_k1": 3
+ },
+ "sig_by_source": {
+  "dat.ns": 300,
+  "dat.ad": 3,
+  "metadat": 96,
+  "probe": 18
+ },
+ "FI_min": 1,
+ "FI_max": 543,
+ "FI_median": 11,
+ "cannot_be_altered": 0,
+ "modification_steps_R": 9697,
+ "original": {
+  "checks": 83001,
+  "passed": 65860,
+  "failed_configurations": 281,
+  "FI_differs": 84,
+  "pooled_differs_configurations": 69,
+  "inputs_with_double_zero_or_all_event_rows": 23,
+  "k1_probe_FI": {
+   "OR": 5,
+   "RR": 5,
+   "RD": 6
+  },
+  "page_probes_failed": [
+   "page-probe empty-field-first",
+   "page-probe non-integer"
+  ]
+ },
+ "fixed": {
+  "checks": 82893,
+  "passed": 82844,
+  "failed_configurations": 9,
+  "tie_attributable": 49,
+  "max_numeric_difference_nonpath": 1.0851860486624299e-14,
+  "max_step_difference_excluding_ties": 4.440892098500626e-15,
+  "max_numeric_difference_all_agreeing": 1.0851860486624299e-14
+ }
+}

@@ -1,0 +1,52 @@
+﻿  coverage                          1887/1887    max diff -
+  page error                        1884/1884    max diff -
+  pooled estimate                   1884/1884    max diff 3.05e-15
+  CI lower                          1884/1884    max diff 1.09e-14
+  CI upper                          1884/1884    max diff 3.99e-15
+  significance                      1884/1884    max diff -
+  page: pooled cell                 5652/5652    max diff -
+  refusal (non-significant)         1467/1467    max diff -
+  page: direction cell              1884/1884    max diff -
+  page: listed modifications        1887/1887    max diff -
+  FI                                 417/417     max diff -
+  FQ                                 417/417     max diff 0.00e+0
+  direction                          417/417     max diff -
+  page: FI cell                      417/417     max diff -
+  page: FQ cell                      417/417     max diff -
+  path: study                       9671/9697    max diff -
+  path: arm                         9686/9697    max diff -
+  path: direction                   9686/9697    max diff -
+  step estimate                     9697/9697    max diff 2.55e-15
+  step CI lower                     9697/9697    max diff 4.44e-15
+  step CI upper                     9697/9697    max diff 1.55e-15
+  modified table                     416/417     max diff -
+  refusal (k = 1)                      3/3       max diff -
+  page-input probes                    9/9       max diff -
+fixed: 82844/82893 checks pass (1887 configurations) ÔÇö GATE FAIL
+fixed (post-hoc tie-qualified): 49 of 49 failed checks are floating-point near-ties (9 configurations, candidate limits within 1e-12 relative); 0 other failures ÔÇö TIE-QUALIFIED GATE PASS
+first failures (49 total):
+    path: study | fragility::dat.ns/ma.id=45::OR step 45 | app 84 vs R 73
+    path: study | fragility::dat.ns/ma.id=45::OR step 46 | app 73 vs R 84
+    path: study | fragility::dat.ns/ma.id=95::OR step 10 | app 51 vs R 50
+    path: study | fragility::dat.ns/ma.id=95::OR step 11 | app 50 vs R 51
+    path: study | fragility::dat.ns/ma.id=143::OR step 21 | app 79 vs R 2
+    path: study | fragility::dat.ns/ma.id=143::OR step 22 | app 2 vs R 79
+    path: study | fragility::dat.ns/ma.id=143::OR step 40 | app 95 vs R 81
+    path: study | fragility::dat.ns/ma.id=143::OR step 41 | app 81 vs R 95
+    path: study | fragility::dat.ns/ma.id=192::OR step 6 | app 2 vs R 98
+    path: study | fragility::dat.ns/ma.id=192::OR step 7 | app 98 vs R 2
+    path: study | fragility::dat.ns/ma.id=192::OR step 22 | app 98 vs R 2
+    path: study | fragility::dat.ns/ma.id=192::OR step 23 | app 2 vs R 98
+    path: study | fragility::dat.ns/ma.id=192::OR step 89 | app 2 vs R 98
+    path: study | fragility::dat.ns/ma.id=192::OR step 90 | app 98 vs R 2
+    path: study | fragility::dat.ns/ma.id=192::OR step 124 | app 98 vs R 2
+    path: study | fragility::dat.ns/ma.id=192::OR step 125 | app 2 vs R 98
+    path: study | fragility::dat.ns/ma.id=192::RR step 103 | app 2 vs R 98
+    path: study | fragility::dat.ns/ma.id=192::RR step 104 | app 98 vs R 2
+    path: study | fragility::dat.ns/ma.id=192::RR step 147 | app 2 vs R 98
+    path: study | fragility::dat.ns/ma.id=192::RR step 149 | app 98 vs R 2
+    path: study | fragility::dat.ns/ma.id=192::RD step 145 | app 19 vs R 18
+    path: study | fragility::dat.ns/ma.id=192::RD step 146 | app 18 vs R 19
+    path: arm | fragility::dat.ns/ma.id=452::OR step 44 | app "treatment" vs R "control"
+    path: direction | fragility::dat.ns/ma.id=452::OR step 44 | app 1 vs R -1
+    modified table | fragility::dat.ns/ma.id=452::OR | app [[3,5,2,6,7,3,5,4,13,1,182,0,2,7,0,0,6,5,5,27,8,3,30,11,3,4,9,1,3,5,4,0,6,0,5,4,1,6,3,0,5,4,8],[7,1,5,7,9,1,1,3,12,3,207,6,9,17,2,40,12,2,1,34,7,1,35,4,1,8,5,7,1,2,1,2,3,2,10,1,4,8,5,0,13,12,23]] vs R [[3,5,2,6,7,3,5,4,13,1,182,0,2,7,0,0,6,5,5,27,8,3,30,10,3,4,9,1,3,5,4,0,6,0,5,4,1,6,3,0,5,4,8],[7,1,5,7,9,1,1,3,12,3,207,6,9,17,2,40,12,2,1,34,7,1,35,3,1,8,5,7,1,2,1,2,3,2,10,1,4,8,5,0,13,12,23]]

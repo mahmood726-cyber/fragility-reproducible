@@ -1,0 +1,25 @@
+quantity,checks,passed,max_difference,tolerance
+"coverage",1887,1887,,0
+"page error",1884,1884,,0
+"pooled estimate",1884,1815,0.2374218148271684,1e-9
+"CI lower",1884,1815,0.11038654057902769,1e-9
+"CI upper",1884,1815,0.35126602252748657,1e-9
+"significance",1884,1884,,0
+"page: pooled cell",5652,5498,,0
+"refusal (non-significant)",1467,1467,,0
+"page: direction cell",1884,1884,,0
+"page: listed modifications",1887,1800,,0
+"FI",417,333,,0
+"FQ",417,333,0.011464968152866243,1e-9
+"direction",417,417,,0
+"page: FI cell",417,333,,0
+"page: FQ cell",417,333,,0
+"path: study",9715,7305,,0
+"path: arm",9715,8676,,0
+"path: direction",9715,8676,,0
+"step estimate",9715,5832,0.059923362756125365,1e-9
+"step CI lower",9715,5832,0.1891821477597957,1e-9
+"step CI upper",9715,5832,0.07575900977803798,1e-9
+"modified table",417,202,,0
+"refusal (k = 1)",3,0,,0
+"page-input probes",9,7,,0

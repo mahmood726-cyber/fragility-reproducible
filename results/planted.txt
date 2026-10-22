@@ -1,0 +1,12 @@
+﻿PLANTED D1 in fragility::dat.ns/ma.id=6::RD
+fixed+D1: 82843/82893 checks pass (1887 configurations) ÔÇö GATE FAIL
+fixed+D1 (post-hoc tie-qualified): 49 of 50 failed checks are floating-point near-ties (9 configurations, candidate limits within 1e-12 relative); 1 other failures ÔÇö TIE-QUALIFIED GATE FAIL
+exit status 1 -> detected (gate FAIL as required)
+PLANTED D2 in fragility::dat.ns/ma.id=6::RD
+fixed+D2: 82821/82871 checks pass (1887 configurations) ÔÇö GATE FAIL
+fixed+D2 (post-hoc tie-qualified): 49 of 50 failed checks are floating-point near-ties (9 configurations, candidate limits within 1e-12 relative); 1 other failures ÔÇö TIE-QUALIFIED GATE FAIL
+exit status 1 -> detected (gate FAIL as required)
+PLANTED D3 in fragility::dat.ns/ma.id=6::RD
+fixed+D3: 82843/82893 checks pass (1887 configurations) ÔÇö GATE FAIL
+fixed+D3 (post-hoc tie-qualified): 49 of 50 failed checks are floating-point near-ties (9 configurations, candidate limits within 1e-12 relative); 1 other failures ÔÇö TIE-QUALIFIED GATE FAIL
+exit status 1 -> detected (gate FAIL as required)

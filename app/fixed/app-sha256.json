@@ -1,0 +1,13 @@
+{
+  "commit": "6d485e8d4ff6205ba54eb49a9885503c7ab2affa",
+  "files": {
+    "fragility/index.html": "9a4c37a2898026475820e51af575ae7aeee71defb03339604e18b96de1452950",
+    "shared/build-info.js": "232a5a903b1fcc451fede886d11688a80c0dce736d60a3613cc8ef5d41c94668",
+    "shared/ma-core.js": "ec80f783258b3d49eaa6cabdd19bb794ddeead3db891602f694861188a303058",
+    "shared/fragility.js": "eb84fd3eb99b0bcbb85c6d470197b2934a8ce8587faa1ccd9488570c4352d932",
+    "hub/shared/a11y-landmarks.js": "f7a89f3c72dd80f666d16d52592a7e60f45fba62efc9dfeb4c2faf7fb0e8b5a2",
+    "hub/app-style.css": "475254903d40eebe241574975f1ddff13808c8ad478c17137fda449a3952361f",
+    "shared/forced-colors.css": "a967581cb9dfe03bcd6158264353dd8c3fff386d2919143587aa507a24e0c39c",
+    "LICENSE": "9ef93bba7449dd90d4d56d657049842fc7ff0b073fb669b79daf267d68c1c8c6"
+  }
+}

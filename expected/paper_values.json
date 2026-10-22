@@ -1,0 +1,6 @@
+{
+  "configurations": 1887,
+  "status": {"sig": 417, "nonsig": 1467, "error_k1": 3},
+  "original": {"checks": 83001, "passed": 65860, "pass": false, "tie_pass": false, "tie_attributable": 34},
+  "fixed": {"checks": 82893, "passed": 82844, "pass": false, "tie_pass": true, "tie_attributable": 49}
+}

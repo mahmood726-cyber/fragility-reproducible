@@ -1,0 +1,405 @@
+{
+ "label": "fixed",
+ "final_line": "fixed: 82844/82893 checks pass (1887 configurations) — GATE FAIL",
+ "pass": false,
+ "tie_line": "fixed (post-hoc tie-qualified): 49 of 49 failed checks are floating-point near-ties (9 configurations, candidate limits within 1e-12 relative); 0 other failures — TIE-QUALIFIED GATE PASS",
+ "tie_pass": true,
+ "tie_attributable": 49,
+ "quantities": {
+  "coverage": {
+   "checks": 1887,
+   "passed": 1887,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "page error": {
+   "checks": 1884,
+   "passed": 1884,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "pooled estimate": {
+   "checks": 1884,
+   "passed": 1884,
+   "max_difference": 3.0531133177191805e-15,
+   "tolerance": 1e-9
+  },
+  "CI lower": {
+   "checks": 1884,
+   "passed": 1884,
+   "max_difference": 1.0851860486624299e-14,
+   "tolerance": 1e-9
+  },
+  "CI upper": {
+   "checks": 1884,
+   "passed": 1884,
+   "max_difference": 3.991049137194585e-15,
+   "tolerance": 1e-9
+  },
+  "significance": {
+   "checks": 1884,
+   "passed": 1884,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "page: pooled cell": {
+   "checks": 5652,
+   "passed": 5652,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "refusal (non-significant)": {
+   "checks": 1467,
+   "passed": 1467,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "page: direction cell": {
+   "checks": 1884,
+   "passed": 1884,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "page: listed modifications": {
+   "checks": 1887,
+   "passed": 1887,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "FI": {
+   "checks": 417,
+   "passed": 417,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "FQ": {
+   "checks": 417,
+   "passed": 417,
+   "max_difference": 0,
+   "tolerance": 1e-9
+  },
+  "direction": {
+   "checks": 417,
+   "passed": 417,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "page: FI cell": {
+   "checks": 417,
+   "passed": 417,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "page: FQ cell": {
+   "checks": 417,
+   "passed": 417,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "path: study": {
+   "checks": 9697,
+   "passed": 9671,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "path: arm": {
+   "checks": 9697,
+   "passed": 9686,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "path: direction": {
+   "checks": 9697,
+   "passed": 9686,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "step estimate": {
+   "checks": 9697,
+   "passed": 9697,
+   "max_difference": 2.55351295663786e-15,
+   "tolerance": 1e-9
+  },
+  "step CI lower": {
+   "checks": 9697,
+   "passed": 9697,
+   "max_difference": 4.440892098500626e-15,
+   "tolerance": 1e-9
+  },
+  "step CI upper": {
+   "checks": 9697,
+   "passed": 9697,
+   "max_difference": 1.5543122344752192e-15,
+   "tolerance": 1e-9
+  },
+  "modified table": {
+   "checks": 417,
+   "passed": 416,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "refusal (k = 1)": {
+   "checks": 3,
+   "passed": 3,
+   "max_difference": null,
+   "tolerance": 0
+  },
+  "page-input probes": {
+   "checks": 9,
+   "passed": 9,
+   "max_difference": null,
+   "tolerance": 0
+  }
+ },
+ "total": {
+  "checks": 82893,
+  "passed": 82844
+ },
+ "failures": [
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=45::OR step 45",
+   "detail": "app 84 vs R 73"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=45::OR step 46",
+   "detail": "app 73 vs R 84"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=95::OR step 10",
+   "detail": "app 51 vs R 50"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=95::OR step 11",
+   "detail": "app 50 vs R 51"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=143::OR step 21",
+   "detail": "app 79 vs R 2"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=143::OR step 22",
+   "detail": "app 2 vs R 79"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=143::OR step 40",
+   "detail": "app 95 vs R 81"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=143::OR step 41",
+   "detail": "app 81 vs R 95"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::OR step 6",
+   "detail": "app 2 vs R 98"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::OR step 7",
+   "detail": "app 98 vs R 2"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::OR step 22",
+   "detail": "app 98 vs R 2"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::OR step 23",
+   "detail": "app 2 vs R 98"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::OR step 89",
+   "detail": "app 2 vs R 98"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::OR step 90",
+   "detail": "app 98 vs R 2"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::OR step 124",
+   "detail": "app 98 vs R 2"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::OR step 125",
+   "detail": "app 2 vs R 98"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::RR step 103",
+   "detail": "app 2 vs R 98"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::RR step 104",
+   "detail": "app 98 vs R 2"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::RR step 147",
+   "detail": "app 2 vs R 98"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::RR step 149",
+   "detail": "app 98 vs R 2"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::RD step 145",
+   "detail": "app 19 vs R 18"
+  },
+  {
+   "quantity": "path: study",
+   "where": "fragility::dat.ns/ma.id=192::RD step 146",
+   "detail": "app 18 vs R 19"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "fragility::dat.ns/ma.id=452::OR step 44",
+   "detail": "app \"treatment\" vs R \"control\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "fragility::dat.ns/ma.id=452::OR step 44",
+   "detail": "app 1 vs R -1"
+  },
+  {
+   "quantity": "modified table",
+   "where": "fragility::dat.ns/ma.id=452::OR",
+   "detail": "app [[3,5,2,6,7,3,5,4,13,1,182,0,2,7,0,0,6,5,5,27,8,3,30,11,3,4,9,1,3,5,4,0,6,0,5,4,1,6,3,0,5,4,8],[7,1,5,7,9,1,1,3,12,3,207,6,9,17,2,40,12,2,1,34,7,1,35,4,1,8,5,7,1,2,1,2,3,2,10,1,4,8,5,0,13,12,23]] vs R [[3,5,2,6,7,3,5,4,13,1,182,0,2,7,0,0,6,5,5,27,8,3,30,10,3,4,9,1,3,5,4,0,6,0,5,4,1,6,3,0,5,4,8],[7,1,5,7,9,1,1,3,12,3,207,6,9,17,2,40,12,2,1,34,7,1,35,3,1,8,5,7,1,2,1,2,3,2,10,1,4,8,5,0,13,12,23]]"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 18",
+   "detail": "app \"control\" vs R \"treatment\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 18",
+   "detail": "app 1 vs R -1"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 19",
+   "detail": "app \"control\" vs R \"treatment\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 19",
+   "detail": "app 1 vs R -1"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 20",
+   "detail": "app \"control\" vs R \"treatment\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 20",
+   "detail": "app 1 vs R -1"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 21",
+   "detail": "app \"control\" vs R \"treatment\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 21",
+   "detail": "app 1 vs R -1"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 22",
+   "detail": "app \"control\" vs R \"treatment\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 22",
+   "detail": "app 1 vs R -1"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 24",
+   "detail": "app \"treatment\" vs R \"control\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 24",
+   "detail": "app -1 vs R 1"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 25",
+   "detail": "app \"treatment\" vs R \"control\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 25",
+   "detail": "app -1 vs R 1"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 26",
+   "detail": "app \"treatment\" vs R \"control\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 26",
+   "detail": "app -1 vs R 1"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 27",
+   "detail": "app \"treatment\" vs R \"control\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 27",
+   "detail": "app -1 vs R 1"
+  },
+  {
+   "quantity": "path: arm",
+   "where": "metadat::dat.linde2005::OR step 28",
+   "detail": "app \"treatment\" vs R \"control\""
+  },
+  {
+   "quantity": "path: direction",
+   "where": "metadat::dat.linde2005::OR step 28",
+   "detail": "app -1 vs R 1"
+  },
+  {
+   "quantity": "path: study",
+   "where": "metadat::dat.linde2005::RR step 70",
+   "detail": "app 7 vs R 3"
+  },
+  {
+   "quantity": "path: study",
+   "where": "metadat::dat.linde2005::RR step 71",
+   "detail": "app 3 vs R 7"
+  },
+  {
+   "quantity": "path: study",
+   "where": "metadat::dat.linde2005::RR step 84",
+   "detail": "app 3 vs R 7"
+  },
+  {
+   "quantity": "path: study",
+   "where": "metadat::dat.linde2005::RR step 85",
+   "detail": "app 7 vs R 3"
+  }
+ ]
+}

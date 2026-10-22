@@ -1,0 +1,26 @@
+{
+  "title": "Fragility index for meta-analysis in the browser: validation against the R package fragility",
+  "creators": [
+    {
+      "name": "Ahmad, Mahmood",
+      "orcid": "0000-0001-9107-3704"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mahmood726-cyber/allmeta",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "<ALLMETA_RELEASE>",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ],
+  "description": "Validation of the allmeta fragility page (meta-analysis fragility index, Atal et al. 2019) against R fragility 2.0 frag.ma(method = DL) with metafor 5.2-1: 629 inputs (fragility dat.ns and dat.ad, metadat two-group data, edge probes) x OR/RR/RD = 1,887 configurations, 417 significant. Original page (allmeta 31e48df) 65860/83001 checks pass; fixed page (6d485e8, branch f1000/p33-fragility) 82844/82893, the 49 failures being floating-point near-ties in the greedy path (candidate limits within 2e-15). The next allmeta release (pending): <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>."
+}

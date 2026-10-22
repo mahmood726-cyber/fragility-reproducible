@@ -1,0 +1,11 @@
+[
+  {"id": "empty-field-middle", "text": "5,,3,10\n8, 100, 18, 100\n5, 90, 14, 95", "expect_parsed": 2},
+  {"id": "empty-field-first", "text": ",10,3,10\n8, 100, 18, 100\n5, 90, 14, 95", "expect_parsed": 2},
+  {"id": "non-integer", "text": "2.5,20,6,20\n8, 100, 18, 100\n5, 90, 14, 95", "expect_parsed": 2},
+  {"id": "events-gt-total", "text": "25,20,6,20\n8, 100, 18, 100\n5, 90, 14, 95", "expect_parsed": 2},
+  {"id": "negative", "text": "-1,20,6,20\n8, 100, 18, 100\n5, 90, 14, 95", "expect_parsed": 2},
+  {"id": "three-fields", "text": "3,20,6\n8, 100, 18, 100\n5, 90, 14, 95", "expect_parsed": 2},
+  {"id": "label-comment-blank", "text": "# header\n\n8, 100, 18, 100, Trial A\n5, 90, 14, 95, Trial B", "expect_parsed": 2},
+  {"id": "trailing-junk", "text": "8oops, 100, 18, 100\n8, 100, 18, 100\n5, 90, 14, 95", "expect_parsed": 2},
+  {"id": "tab-separated", "text": "8\t100\t18\t100\n5\t90\t14\t95", "expect_parsed": 2}
+]

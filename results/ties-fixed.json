@@ -1,0 +1,182 @@
+[
+ {
+  "id": "fragility::dat.ns/ma.id=45",
+  "measure": "OR",
+  "step": 45,
+  "last_step": false,
+  "app": [
+   84,
+   "treatment",
+   1
+  ],
+  "R": [
+   73,
+   "treatment",
+   1
+  ],
+  "app_bound": -0.059215605776715446,
+  "R_bound": -0.0592156057767155,
+  "rel_diff": 9.374412454813673e-16,
+  "R_step_bound": -0.05921560577671561
+ },
+ {
+  "id": "fragility::dat.ns/ma.id=95",
+  "measure": "OR",
+  "step": 10,
+  "last_step": false,
+  "app": [
+   51,
+   "control",
+   -1
+  ],
+  "R": [
+   50,
+   "control",
+   -1
+  ],
+  "app_bound": -0.21483401339061212,
+  "R_bound": -0.21483401339061217,
+  "rel_diff": 2.5839088678349646e-16,
+  "R_step_bound": -0.214834013390612
+ },
+ {
+  "id": "fragility::dat.ns/ma.id=143",
+  "measure": "OR",
+  "step": 21,
+  "last_step": false,
+  "app": [
+   79,
+   "treatment",
+   1
+  ],
+  "R": [
+   2,
+   "treatment",
+   1
+  ],
+  "app_bound": -0.18586458240127549,
+  "R_bound": -0.18586458240127554,
+  "rel_diff": 2.986644927940659e-16,
+  "R_step_bound": -0.1858645824012758
+ },
+ {
+  "id": "fragility::dat.ns/ma.id=192",
+  "measure": "OR",
+  "step": 6,
+  "last_step": false,
+  "app": [
+   2,
+   "treatment",
+   1
+  ],
+  "R": [
+   98,
+   "treatment",
+   1
+  ],
+  "app_bound": -0.3394658706605097,
+  "R_bound": -0.3394658706605097,
+  "rel_diff": 0,
+  "R_step_bound": -0.3394658706605096
+ },
+ {
+  "id": "fragility::dat.ns/ma.id=192",
+  "measure": "RR",
+  "step": 103,
+  "last_step": false,
+  "app": [
+   2,
+   "treatment",
+   1
+  ],
+  "R": [
+   98,
+   "treatment",
+   1
+  ],
+  "app_bound": -0.06742843800790756,
+  "R_bound": -0.06742843800790757,
+  "rel_diff": 2.0581505693765233e-16,
+  "R_step_bound": -0.06742843800790756
+ },
+ {
+  "id": "fragility::dat.ns/ma.id=192",
+  "measure": "RD",
+  "step": 145,
+  "last_step": false,
+  "app": [
+   19,
+   "treatment",
+   1
+  ],
+  "R": [
+   18,
+   "treatment",
+   1
+  ],
+  "app_bound": -0.001721509977426476,
+  "R_bound": -0.0017215099774264796,
+  "rel_diff": 2.0153510565998353e-15,
+  "R_step_bound": -0.0017215099774264796
+ },
+ {
+  "id": "fragility::dat.ns/ma.id=452",
+  "measure": "OR",
+  "step": 44,
+  "last_step": false,
+  "app": [
+   24,
+   "treatment",
+   1
+  ],
+  "R": [
+   24,
+   "control",
+   -1
+  ],
+  "app_bound": -0.07003087923898627,
+  "R_bound": -0.07003087923898632,
+  "rel_diff": 7.926667754922983e-16,
+  "R_step_bound": -0.07003087923898643
+ },
+ {
+  "id": "metadat::dat.linde2005",
+  "measure": "OR",
+  "step": 18,
+  "last_step": false,
+  "app": [
+   3,
+   "control",
+   1
+  ],
+  "R": [
+   3,
+   "treatment",
+   -1
+  ],
+  "app_bound": 0.5511710028082736,
+  "R_bound": 0.5511710028082736,
+  "rel_diff": 0,
+  "R_step_bound": 0.5511710028082728
+ },
+ {
+  "id": "metadat::dat.linde2005",
+  "measure": "RR",
+  "step": 70,
+  "last_step": false,
+  "app": [
+   7,
+   "treatment",
+   -1
+  ],
+  "R": [
+   3,
+   "treatment",
+   -1
+  ],
+  "app_bound": 0.08333423479619378,
+  "R_bound": 0.08333423479619384,
+  "rel_diff": 6.66126608914314e-16,
+  "R_step_bound": 0.08333423479619392
+ }
+]
