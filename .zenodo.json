@@ -17,10 +17,10 @@
       "scheme": "url"
     },
     {
-      "identifier": "<ALLMETA_RELEASE>",
+      "identifier": "https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0",
       "relation": "isDerivedFrom",
       "scheme": "url"
     }
   ],
-  "description": "Validation of the allmeta fragility page (meta-analysis fragility index, Atal et al. 2019) against R fragility 2.0 frag.ma(method = DL) with metafor 5.2-1: 629 inputs (fragility dat.ns and dat.ad, metadat two-group data, edge probes) x OR/RR/RD = 1,887 configurations, 417 significant. Original page (allmeta 31e48df) 65860/83001 checks pass; fixed page (6d485e8, branch f1000/p33-fragility) 82844/82893, the 49 failures being floating-point near-ties in the greedy path (candidate limits within 2e-15). The next allmeta release (pending): <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>."
+  "description": "Validation of the allmeta fragility page (meta-analysis fragility index, Atal et al. 2019) against R fragility 2.0 frag.ma(method = DL) with metafor 5.2-1: 629 inputs (fragility dat.ns and dat.ad, metadat two-group data, edge probes) x OR/RR/RD = 1,887 configurations, 417 significant. Original page (allmeta 31e48df) 65860/83001 checks pass; fixed page (6d485e8, branch f1000/p33-fragility) 82844/82893, the 49 failures being floating-point near-ties in the greedy path (candidate limits within 2e-15). Cites allmeta release v1.10.0, DOI 10.5281/zenodo.24515927; the validated fixed bytes are allmeta commit f3f13ea (branch f1000/p33-fragility), an ancestor of v1.10.0 and not byte-identical to v1.10.0."
 }

@@ -26,7 +26,7 @@ for (const v of ["original", "fixed"]) {
   ok(s.total.checks === ev[v].checks && s.total.passed === ev[v].passed && s.pass === ev[v].pass, `summary-${v} vs paper_values`);
 }
 for (const f of ["CITATION.cff", ".zenodo.json"]) { const t = fs.readFileSync(f, "utf8");
-  ok(t.includes("<ALLMETA_RELEASE>") && t.includes("<ALLMETA_RELEASE_DOI>"), f + " placeholders"); }
+  ok(!t.includes("<ALLMETA") && t.includes("v1.10.0") && t.includes("10.5281/zenodo.24515927"), f + " release v1.10.0 / DOI"); }
 for (const f of files.filter(f => /\.(md|R|cjs|json|cff|txt|csv|log)$/.test(f))) {
   const t = fs.readFileSync(f, "utf8"); ok(!/C:[\\/]Users[\\/]/i.test(t), "local user path in " + f); }
 if (fails.length) { console.log("ARCHIVE FAIL"); fails.forEach(f => console.log("  " + f)); process.exit(1); }

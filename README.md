@@ -4,7 +4,7 @@ Validated page: the allmeta `fragility` app (`fragility/index.html`, `shared/fra
 source commit `31e48df21ba12b1d69618417387714e5d897811b` (allmeta main, `app/original`) and at commit
 `f3f13eab844fa374834fa2ae9a303c8bfbbb6a84` on branch `f1000/p33-fragility` (`app/fixed`; `bench/fix.patch` is the diff
 between them). Upstream: https://github.com/mahmood726-cyber/allmeta. At archive build time the branch was not merged.
-Release: the next allmeta release (pending), <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>.
+Release: cites allmeta v1.10.0, https://github.com/mahmood726-cyber/allmeta/releases/tag/v1.10.0; DOI 10.5281/zenodo.24515927. The validated bytes are allmeta commit `f3f13eab844fa374834fa2ae9a303c8bfbbb6a84`, an ancestor of v1.10.0 and not byte-identical to v1.10.0; see the paper's refreeze trace (13 Nov 2026).
 
 ## What is validated
 
